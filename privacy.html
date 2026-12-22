@@ -3,53 +3,90 @@
 <title>Doki — Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body><main>
 <h1>Privacy Policy</h1>
-<p class="muted">Effective date: October 17, 2026</p>
+<p class="muted">Effective date: December 22, 2026</p>
 
-<div class="card"><strong>In short:</strong> your documents stay on your device and in your own iCloud account. We cannot see them. The app collects only anonymous usage statistics, which you can turn off in Settings.</div>
+<div class="card"><strong>In short:</strong> your documents stay on your device and in your own iCloud account. We run no servers that receive them and cannot see them. The app sends only anonymous usage statistics, which you can turn off in Settings.</div>
 
-<h2>Who we are</h2>
-<p>Doki is developed by the Doki team (“we”). Contact: to be added before release.</p>
+<h2>1. Controller</h2>
+<p>The controller responsible for data processing in connection with Doki within the meaning of Art. 4(7) GDPR is:</p>
+<p>the Doki team<br>will be added before release<br>E-mail: <em>will be added before release</em><br>Phone (optional): will be added before release</p>
+<p>See also the <a href="impressum.html">Impressum</a>.</p>
 
-<h2>Your documents</h2>
+<h2>2. What we never receive</h2>
 <ul>
-<li>Documents, scans, numbers, dates, names and notes you add are stored on your device and synced through Apple iCloud (CloudKit) in your own private iCloud account. Sensitive fields are stored with iCloud encryption.</li>
-<li>We do not operate servers that receive your documents, and we have no access to your iCloud data.</li>
-<li>Text recognition (scanning) runs on your device. Images and recognized text are not sent to us or to third parties.</li>
-<li>If you share documents with family members, they are shared through Apple iCloud with the people you invite. You can stop sharing at any time.</li>
+<li>Your documents, scans, photos, numbers, dates, names, notes and any health information they may contain.</li>
+<li>Your Apple ID, name, e-mail address, payment details, contacts or precise location.</li>
+<li>Your biometric data (Face ID is handled by iOS only).</li>
 </ul>
+<p>Doki has no accounts and no developer-operated backend. Text recognition (scanning, MRZ) runs on your device; images and recognized text are not sent to us or to third parties.</p>
 
-<h2>Anonymous usage statistics</h2>
-<p>To understand how the app is used and improve it, Doki sends anonymous events through TelemetryDeck (TelemetryDeck GmbH, Germany). Events contain only technical values such as the type of screen or action, document category, ranges like “3–5 documents”, app version, device model, system language and region, and the country of residence at country level. They never contain document contents, numbers, names, dates of documents, photos or your contact details.</p>
-<p>The user identifier is an anonymous value that is hashed on your device and again on the server; it is not linked to your Apple ID, e-mail or identity, and it is not used for tracking across apps or websites. You can turn statistics off at any time in Settings → Privacy.</p>
+<h2>3. What is processed, by whom and why</h2>
 
-<h2>Settings and updates</h2>
-<p>From time to time the app downloads a shared settings file and information about renewal periods from the Doki website on GitHub Pages. The request does not contain your data. GitHub, as the hosting provider, can see your IP address.</p>
+<h3>3.1 Your documents (iCloud)</h3>
+<p>Documents, scans and profiles are stored on your device and synced through Apple iCloud (CloudKit, your private database). The text fields of documents (numbers, names, titles, issuing authority, dates, notes) are protected with CloudKit end-to-end encryption: the keys are kept in your iCloud Keychain and Apple cannot read them. Scan images are stored in your private iCloud database under iCloud protection; they are end-to-end encrypted when Advanced Data Protection is enabled in your Apple account. This processing takes place between you and Apple under Apple’s terms; we have no access to the data. When you use family sharing, shared documents are delivered through iCloud only to the people you invite, and you can stop sharing at any time. Some documents may contain health information (for example vaccination records); they are treated like all others and are never sent to us.</p>
 
-<h2>Purchases</h2>
-<p>Subscriptions are processed by Apple through the App Store. We receive only the status of your subscription (for example, active or expired) from Apple, never your payment details.</p>
+<h3>3.2 Anonymous usage statistics (TelemetryDeck)</h3>
+<p>To understand how the app is used and to improve it, Doki sends anonymous events through TelemetryDeck (TelemetryDeck GmbH, Germany). Events contain only technical values such as the type of screen or action, document category (never its contents), ranges like “3–5 documents”, app version, device model, system language and region, and the country of residence at country level. The user identifier is a random value that is hashed on your device and again on the server; it is not linked to your Apple ID, e-mail or identity and is not used for tracking across apps or websites. You can turn statistics off at any time in Settings → Privacy.</p>
 
-<h2>Notifications, Face ID and camera</h2>
+<h3>3.3 Campaign attribution (Apple AdServices)</h3>
+<p>Once after installation, if statistics are enabled, the app asks iOS (AdServices framework) for an attribution token and sends it only to Apple (api-adservices.apple.com) to learn whether the install came from an Apple Search Ads campaign. We receive only the campaign result without any identification of you, and record it as one anonymous “acquired user” event. We use no advertising SDK, no advertising identifier (IDFA) and no tracking across apps or websites.</p>
+
+<h3>3.4 Purchases (Apple)</h3>
+<p>Subscriptions and the lifetime purchase are processed by Apple through the App Store (StoreKit). We receive no payment details; the app checks the status of your purchase (for example active, expired, trial) on your device. Offers such as launch prices, retention and win-back offers are granted and verified by Apple.</p>
+
+<h3>3.5 Settings and renewal information (Apple iCloud)</h3>
+<p>From time to time the app loads its settings and information about renewal periods from Doki’s public iCloud database (Apple CloudKit). The request contains none of your data and does not need your iCloud account; your plan, language and country are evaluated on your device. The data is signed by the developer and checked by the app.</p>
+
+<!-- FIREBASE: enable together with Firebase Remote Config (docs/firebase.md), then add Google LLC to the legal bases below and to the recipients.
+<h3>3.6 Feature switches and experiments (Firebase Remote Config)</h3>
+<p>To switch features on or off and to compare two versions of a screen without releasing a new app version, Doki retrieves settings from Firebase Remote Config, a service of Google. For this, Google receives a random installation identifier created by the Firebase SDK, the app identifier, your device’s country and language, time zone, operating system version and IP address. This data is not linked to your documents, Apple ID or identity, is not used for advertising or tracking, and Google acts as our processor. Which version of a screen you see is chosen at random.</p>
+-->
+
+<h3>3.7 Local features</h3>
 <ul>
 <li>Expiry reminders are local notifications scheduled on your device.</li>
-<li>Face ID / passcode protection uses Apple’s system authentication; we never receive biometric data.</li>
-<li>The camera is used only to scan documents when you choose to.</li>
+<li>Face ID / passcode protection is optional and uses Apple’s system authentication.</li>
+<li>The camera and photo library are used only when you choose to scan or import documents.</li>
+<li>The start date of the launch price is stored in your keychain and synced by iCloud Keychain, so that the offer does not start again after a reinstall. We do not receive it.</li>
 </ul>
 
-<h2>What we do not do</h2>
-<ul><li>No advertising, no ad tracking, no selling or sharing of data with data brokers.</li><li>No account or registration required.</li></ul>
+<h2>4. Legal bases (Art. 6 GDPR)</h2>
+<ul>
+<li>Providing the app and your purchases (3.4, 3.5): performance of a contract, Art. 6(1)(b).</li>
+<li>Anonymous statistics (3.2) and campaign attribution (3.3): our legitimate interest in improving the app and measuring our marketing, Art. 6(1)(f). Because the data is anonymous or pseudonymous and not used for tracking, your interests do not outweigh it; you can object at any time by turning statistics off in Settings, which also disables attribution.</li>
+<li>Storage in your own iCloud (3.1): carried out by you with Apple; we do not process these data. Where you share documents with family members, you decide on the sharing yourself.</li>
+<li>Reading or writing information on your device (Section 25 TDDDG) is limited to what is strictly necessary for the service you requested, or is done with your consent where required.</li>
+</ul>
 
-<h2>Data retention and deletion</h2>
-<p>Your documents are kept until you delete them in the app or delete the app’s data from iCloud (iPhone Settings → your name → iCloud → Manage Storage). Anonymous statistics are kept by TelemetryDeck in aggregated form and cannot be linked back to you.</p>
+<h2>5. Recipients and transfers</h2>
+<p>Recipients are Apple (iCloud, including app settings and renewal information, App Store, AdServices), TelemetryDeck GmbH (processor, servers in the EU) and GitHub (hosting of the public website). Where data is processed in the USA, this is based on the provider’s participation in the EU-US Data Privacy Framework or standard contractual clauses.</p>
 
-<h2>Your rights</h2>
-<p>Depending on where you live (for example under the GDPR), you may have the right to access, correct or delete data and to object to processing. Because we do not hold your documents or identifying information, most requests can be fulfilled directly in the app. For anything else, contact us at to be added before release.</p>
+<h2>6. Retention</h2>
+<p>Documents stay until you delete them. Statistics are kept by TelemetryDeck in aggregated, non-identifying form. E-mails to support are kept as long as needed to answer you and then deleted, unless legal retention duties apply.</p>
 
-<h2>Children</h2>
-<p>Doki can store documents of family members, including children, added by an adult. The app is not directed at children under 13 for independent use.</p>
+<h2>7. Deleting your data</h2>
+<ul>
+<li><strong>In the app:</strong> Settings → Privacy → Delete all data removes all documents, profiles and scans from this iPhone and from your iCloud; the deletion syncs to your other devices. Single documents can be deleted at any time.</li>
+<li><strong>In iCloud:</strong> iPhone Settings → your name → iCloud → Manage Storage → Doki → Delete data.</li>
+<li><strong>Backups:</strong> a backup file (.dokibackup) you created is encrypted and stored where you saved it; delete it yourself.</li>
+<li><strong>Statistics:</strong> anonymous statistics cannot be linked back to you and therefore cannot be deleted individually. Turn them off in Settings → Privacy.</li>
+<li>Deleting the app removes local data; data in iCloud remains until deleted as above.</li>
+</ul>
 
-<h2>Information about renewal rules</h2>
-<p>Renewal periods and links to official websites are provided for convenience and may be out of date. Always check the official source. This is not legal advice.</p>
+<h2>8. Your rights</h2>
+<p>Under the GDPR you have the right of access (Art. 15), rectification (16), erasure (17), restriction (18), data portability (20) and objection (21), and the right to withdraw consent at any time. Because we hold neither your documents nor identifying information, most requests can be fulfilled directly in the app (export via backup, deletion). For anything else write to <em>will be added before release</em>. You may also lodge a complaint with a supervisory authority, in particular in your country of residence or at the authority responsible for the controller.</p>
 
-<h2>Changes</h2>
-<p>We will update this page and the effective date if this policy changes.</p>
+<h2>9. Children</h2>
+<p>An adult can add documents of family members, including children. The app is not directed at children under 16 for independent use, and we do not knowingly collect data from them.</p>
+
+<h2>10. Security</h2>
+<p>Data is protected by iOS data protection, optional Face ID / passcode lock, iCloud encryption and encrypted backups. Transfers use TLS. No system is perfectly secure; keep originals of important documents.</p>
+
+<h2>11. Information about renewal rules</h2>
+<p>Renewal periods and links to official websites are provided for convenience and may be out of date. Always check the official source. This is not legal advice; see the <a href="terms.html">Terms of Use</a>.</p>
+
+<h2>12. Contact and changes</h2>
+<p>Questions: <em>will be added before release</em>. We will update this page and the effective date if this policy changes; material changes are announced in the app.</p>
+
+<footer><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="support.html">Support</a><a href="impressum.html">Impressum</a><a href="ru/privacy.html" hreflang="ru">Русский</a><a href="uk/privacy.html" hreflang="uk">Українська</a><a href="de/privacy.html" hreflang="de">Deutsch</a><a href="es/privacy.html" hreflang="es">Español</a><a href="pt-br/privacy.html" hreflang="pt-br">Português</a></footer>
 </main></body></html>

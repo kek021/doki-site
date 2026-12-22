@@ -11,3 +11,10 @@ a{color:var(--brand)}
 nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:32px;font-size:15px}
 .card{background:var(--card);border-radius:18px;padding:16px 20px;margin:16px 0}
 ul{padding-left:22px}
+footer{display:flex;gap:16px;flex-wrap:wrap;margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+dt{font-weight:600;margin-top:12px}
+dd{margin:0}
+/* 375 px: длинные слова и адреса переносятся, широкие элементы не раздвигают страницу (29 V) */
+main{overflow-wrap:anywhere}
+img,table,pre{max-width:100%}
+pre{overflow-x:auto}

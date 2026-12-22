@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doki — Política de privacidade</title><link rel="stylesheet" href="../style.css"></head>
+<body><main>
+<h1>Política de privacidade</h1>
+<p class="muted">Esta é uma tradução informativa; em caso de divergência, prevalece a <a href="../privacy.html">versão em inglês</a>.</p>
+<p class="muted">Data de vigência: 22 de dezembro de 2026</p>
+
+<div class="card"><strong>Em resumo:</strong> seus documentos ficam no seu dispositivo e na sua própria conta do iCloud. Não operamos servidores que os recebam e não podemos vê-los. O app envia apenas estatísticas de uso anônimas, que você pode desativar nos Ajustes.</div>
+
+<h2>1. Controlador</h2>
+<p>O controlador responsável pelo tratamento de dados relacionado ao Doki, na acepção do art. 4(7) do GDPR, é:</p>
+<p>a equipe do Doki<br>será adicionado antes do lançamento<br>E-mail: <em>será adicionado antes do lançamento</em><br>Telefone (opcional): será adicionado antes do lançamento</p>
+<p>Veja também o <a href="impressum.html">Impressum</a>.</p>
+
+<h2>2. O que nunca recebemos</h2>
+<ul>
+<li>Seus documentos, digitalizações, fotos, números, datas, nomes, anotações e quaisquer informações de saúde que eles possam conter.</li>
+<li>Seu ID Apple, nome, endereço de e-mail, dados de pagamento, contatos ou localização precisa.</li>
+<li>Seus dados biométricos (o Face ID é tratado apenas pelo iOS).</li>
+</ul>
+<p>O Doki não tem contas nem back-end operado pelo desenvolvedor. O reconhecimento de texto (digitalização, MRZ) é executado no seu dispositivo; imagens e textos reconhecidos não são enviados a nós nem a terceiros.</p>
+
+<h2>3. O que é tratado, por quem e para quê</h2>
+
+<h3>3.1 Seus documentos (iCloud)</h3>
+<p>Documentos, digitalizações e perfis são armazenados no seu dispositivo e sincronizados pelo Apple iCloud (CloudKit, seu banco de dados privado). Os campos de texto dos documentos (números, nomes, títulos, órgão emissor, datas, notas) são protegidos pela criptografia de ponta a ponta do CloudKit: as chaves ficam no seu Chaveiro do iCloud e a Apple não consegue lê-las. As imagens das digitalizações ficam no seu banco de dados privado do iCloud, sob a proteção do iCloud; elas têm criptografia de ponta a ponta quando a Proteção Avançada de Dados está ativada na sua conta Apple. Esse tratamento ocorre entre você e a Apple, conforme os termos da Apple; não temos acesso aos dados. Quando você usa o compartilhamento em família, os documentos compartilhados são entregues pelo iCloud somente às pessoas que você convidar, e você pode parar de compartilhar a qualquer momento. Alguns documentos podem conter informações de saúde (por exemplo, cadernetas de vacinação); eles são tratados como todos os outros e nunca são enviados a nós.</p>
+
+<h3>3.2 Estatísticas de uso anônimas (TelemetryDeck)</h3>
+<p>Para entender como o app é usado e melhorá-lo, o Doki envia eventos anônimos pelo TelemetryDeck (TelemetryDeck GmbH, Alemanha). Os eventos contêm apenas valores técnicos, como o tipo de tela ou ação, a categoria do documento (nunca o conteúdo), faixas como "3–5 documentos", versão do app, modelo do dispositivo, idioma e região do sistema e o país de residência no nível de país. O identificador de usuário é um valor aleatório que passa por hash no seu dispositivo e novamente no servidor; ele não está vinculado ao seu ID Apple, e-mail ou identidade e não é usado para rastreamento entre apps ou sites. Você pode desativar as estatísticas a qualquer momento em Ajustes → Privacidade.</p>
+
+<h3>3.3 Atribuição de campanhas (Apple AdServices)</h3>
+<p>Uma vez após a instalação, se as estatísticas estiverem ativadas, o app solicita ao iOS (framework AdServices) um token de atribuição e o envia somente à Apple (api-adservices.apple.com) para saber se a instalação veio de uma campanha do Apple Search Ads. Recebemos apenas o resultado da campanha, sem qualquer identificação sua, e o registramos como um único evento anônimo de "usuário adquirido". Não usamos nenhum SDK de publicidade, nenhum identificador de publicidade (IDFA) nem rastreamento entre apps ou sites.</p>
+
+<h3>3.4 Compras (Apple)</h3>
+<p>As assinaturas e a compra vitalícia são processadas pela Apple por meio da App Store (StoreKit). Não recebemos dados de pagamento; o app verifica o status da sua compra (por exemplo, ativa, expirada, período de avaliação) no seu dispositivo. Ofertas como o preço de lançamento, ofertas de retenção e de reconquista são concedidas e verificadas pela Apple.</p>
+
+<h3>3.5 Configurações e informações de renovação (Apple iCloud)</h3>
+<p>De tempos em tempos, o app carrega suas configurações e informações sobre prazos de renovação do banco de dados público do Doki no iCloud (Apple CloudKit). A solicitação não contém nenhum dado seu e não precisa da sua conta do iCloud; seu plano, idioma e país são avaliados no seu dispositivo. Os dados são assinados pelo desenvolvedor e verificados pelo app.</p>
+
+<!-- FIREBASE: ative junto com o Firebase Remote Config (docs/firebase.md), depois adicione a Google LLC às bases legais abaixo e aos destinatários.
+<h3>3.6 Chaves de recursos e experimentos (Firebase Remote Config)</h3>
+<p>Para ativar ou desativar recursos e comparar duas versões de uma tela sem lançar uma nova versão do app, o Doki obtém configurações do Firebase Remote Config, um serviço do Google. Para isso, o Google recebe um identificador de instalação aleatório criado pelo SDK do Firebase, o identificador do app, o país e o idioma do seu dispositivo, o fuso horário, a versão do sistema operacional e o endereço IP. Esses dados não são vinculados aos seus documentos, ao seu ID Apple nem à sua identidade, não são usados para publicidade ou rastreamento, e o Google atua como nosso operador. A versão da tela que você vê é escolhida aleatoriamente.</p>
+-->
+
+<h3>3.7 Recursos locais</h3>
+<ul>
+<li>Os lembretes de vencimento são notificações locais agendadas no seu dispositivo.</li>
+<li>A proteção por Face ID / código é opcional e usa a autenticação do sistema da Apple.</li>
+<li>A câmera e a biblioteca de fotos são usadas somente quando você opta por digitalizar ou importar documentos.</li>
+<li>A data de início do preço de lançamento fica nas suas chaves e é sincronizada pelas Chaves do iCloud, para que a oferta não recomece após reinstalar o app. Nós não a recebemos.</li>
+</ul>
+
+<h2>4. Bases legais (art. 6 do GDPR)</h2>
+<ul>
+<li>Fornecimento do app e das suas compras (3.4, 3.5): execução de um contrato, art. 6(1)(b).</li>
+<li>Estatísticas anônimas (3.2) e atribuição de campanhas (3.3): nosso legítimo interesse em melhorar o app e medir nosso marketing, art. 6(1)(f). Como os dados são anônimos ou pseudonimizados e não são usados para rastreamento, seus interesses não prevalecem sobre ele; você pode se opor a qualquer momento desativando as estatísticas nos Ajustes, o que também desativa a atribuição.</li>
+<li>Armazenamento no seu próprio iCloud (3.1): realizado por você junto à Apple; não tratamos esses dados. Quando você compartilha documentos com familiares, a decisão de compartilhar é sua.</li>
+<li>A leitura ou gravação de informações no seu dispositivo (Seção 25 TDDDG) limita-se ao estritamente necessário para o serviço solicitado por você ou é feita com o seu consentimento, quando exigido.</li>
+</ul>
+
+<h2>5. Destinatários e transferências</h2>
+<p>Os destinatários são a Apple (iCloud, incluindo configurações do app e informações de renovação, App Store, AdServices), a TelemetryDeck GmbH (operadora, servidores na UE) e o GitHub (hospedagem do site público). Quando os dados são tratados nos EUA, isso se baseia na participação do provedor no EU-US Data Privacy Framework ou em cláusulas contratuais padrão.</p>
+
+<h2>6. Retenção</h2>
+<p>Os documentos permanecem até que você os exclua. As estatísticas são mantidas pelo TelemetryDeck de forma agregada e não identificável. Os e-mails enviados ao suporte são mantidos pelo tempo necessário para responder a você e depois excluídos, salvo se houver obrigações legais de retenção.</p>
+
+<h2>7. Exclusão dos seus dados</h2>
+<ul>
+<li><strong>No app:</strong> Ajustes → Privacidade → Excluir todos os dados remove todos os documentos, perfis e digitalizações deste iPhone e do seu iCloud; a exclusão é sincronizada com seus outros dispositivos. Documentos individuais podem ser excluídos a qualquer momento.</li>
+<li><strong>No iCloud:</strong> Ajustes do iPhone → seu nome → iCloud → Gerenciar armazenamento → Doki → Excluir dados.</li>
+<li><strong>Cópias de segurança:</strong> um arquivo de cópia (.dokibackup) que você criou é criptografado e fica onde você o salvou; exclua-o por conta própria.</li>
+<li><strong>Estatísticas:</strong> as estatísticas anônimas não podem ser associadas a você e, por isso, não podem ser excluídas individualmente. Desative-as em Ajustes → Privacidade.</li>
+<li>Excluir o app remove os dados locais; os dados no iCloud permanecem até serem excluídos como descrito acima.</li>
+</ul>
+
+<h2>8. Seus direitos</h2>
+<p>De acordo com o GDPR, você tem direito de acesso (art. 15), retificação (16), apagamento (17), limitação (18), portabilidade dos dados (20) e oposição (21), além do direito de retirar o consentimento a qualquer momento. Como não temos nem seus documentos nem informações de identificação, a maioria das solicitações pode ser atendida diretamente no app (exportação por cópia de segurança, exclusão). Para qualquer outra questão, escreva para <em>será adicionado antes do lançamento</em>. Você também pode apresentar uma reclamação a uma autoridade de supervisão, em especial no seu país de residência ou à autoridade responsável pelo controlador.</p>
+
+<h2>9. Crianças</h2>
+<p>Um adulto pode adicionar documentos de familiares, incluindo crianças. O app não é destinado ao uso independente por crianças menores de 16 anos, e não coletamos conscientemente dados delas.</p>
+
+<h2>10. Segurança</h2>
+<p>Os dados são protegidos pela proteção de dados do iOS, pelo bloqueio opcional por Face ID / código, pela criptografia do iCloud e por cópias de segurança criptografadas. As transferências usam TLS. Nenhum sistema é perfeitamente seguro; guarde os originais dos documentos importantes.</p>
+
+<h2>11. Informações sobre regras de renovação</h2>
+<p>Os prazos de renovação e os links para sites oficiais são fornecidos por conveniência e podem estar desatualizados. Sempre confira a fonte oficial. Isto não é aconselhamento jurídico; veja os <a href="terms.html">Termos de uso</a>.</p>
+
+<h2>12. Contato e alterações</h2>
+<p>Dúvidas: <em>será adicionado antes do lançamento</em>. Atualizaremos esta página e a data de vigência se esta política mudar; as alterações relevantes serão comunicadas no app.</p>
+
+<footer><a href="privacy.html">Política de privacidade</a><a href="terms.html">Termos de uso</a><a href="support.html">Suporte</a><a href="impressum.html">Impressum</a><a href="../privacy.html" hreflang="en">English</a><a href="../ru/privacy.html" hreflang="ru">Русский</a><a href="../uk/privacy.html" hreflang="uk">Українська</a><a href="../de/privacy.html" hreflang="de">Deutsch</a><a href="../es/privacy.html" hreflang="es">Español</a></footer>
+</main></body></html>
